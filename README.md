@@ -1,4 +1,4 @@
-# 32-bit-pipelined-MIPS-processor
+# 32-bit Pipelined MIPS Processor
 Design and simulation of a 32-bit, 5-stage pipelined MIPS processor
 
 # 32-bit 5-Stage Pipelined MIPS Processor
